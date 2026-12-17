@@ -4,45 +4,49 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Editorial Light Palette
-        porcelain: '#F5F5F0',
-        stone: '#EBECE6',
-        surface: '#FFFFFF',
-        charcoal: '#202722',
-        slate: '#747C76',
-        borderLight: '#DFE2DA',
-        forest: '#526B59',
-        sage: '#A6B6A2',
-        botanical: '#648C70',
-        brick: '#B87670',
-        // Dark Terminal Workspace Palette
-        graphite: '#202824',
-        graphiteDeep: '#1A201D',
-        charcoalGreen: '#29332E',
-        terminalHover: '#313C36',
-        darkBorder: '#39433D',
-        terminalText: '#F1F2EC',
-        terminalMuted: '#A2AAA2',
-        terminalBuy: '#82A58A',
-        terminalSell: '#C0837C',
+        forest: {
+          DEFAULT: '#253D32',
+          deep: '#1D3028',
+          light: '#335244',
+        },
+        ivory: '#F4F0E6',
+        cream: '#FAF8F2',
+        sand: {
+          DEFAULT: '#C5A77B',
+          light: '#D9C3A3',
+          dark: '#A6885D',
+        },
+        sage: {
+          DEFAULT: '#78866D',
+          light: '#9AA690',
+        },
+        linen: '#E7DFD0',
+        charcoal: '#292D29',
+        muted: '#85877F',
+        border: '#E5E0D5',
+        success: '#64836A',
+        warning: '#B68B50',
+        error: '#B46F64',
+        info: '#71899A',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
-        mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
-      },
-      borderRadius: {
-        terminal: '4px',
-        control: '6px',
-        editorial: '12px',
+        sans: ['Manrope', 'system-ui', 'sans-serif'],
+        dm: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
       },
       boxShadow: {
-        subtle: '0 1px 2px rgba(32, 39, 34, 0.04)',
-        editorial: '0 12px 40px -16px rgba(32, 39, 34, 0.12)',
-        terminal: '0 16px 40px -12px rgba(0, 0, 0, 0.45)',
+        soft: '0 2px 12px -2px rgba(29, 48, 40, 0.06), 0 1px 3px 0 rgba(29, 48, 40, 0.04)',
+        elevated: '0 12px 32px -8px rgba(29, 48, 40, 0.12), 0 4px 12px -4px rgba(29, 48, 40, 0.06)',
+        panel: '0 20px 48px -16px rgba(29, 48, 40, 0.18)',
       },
-      transitionTimingFunction: {
-        aurel: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      animation: {
+        ticker: 'ticker 38s linear infinite',
+      },
+      keyframes: {
+        ticker: {
+          '0%': { transform: 'translateX(0%)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
       },
     },
   },
